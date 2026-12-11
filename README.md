@@ -71,8 +71,8 @@ I'm an aspiring Software Developer passionate about building practical applicati
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your professional email]
+- LinkedIn: https://www.linkedin.com/in/medikunde-parthasarathi-ab3053302/
+- Email: parthasarathimedikunde@gmail.com
 - GitHub: https://github.com/Parthu-1234
 
 ---
